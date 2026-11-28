@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StarType" format=3 uid="uid://gffpfsbat28h"]
+
+[ext_resource type="Texture2D" uid="uid://c51rl5353a45x" path="res://assets/basic_star1.png" id="1_o3day"]
+[ext_resource type="Texture2D" uid="uid://11jv0ofjxk5f" path="res://assets/basic_star2.png" id="2_2kmyk"]
+[ext_resource type="Texture2D" uid="uid://bwtyju3a1gija" path="res://assets/basic_star3.png" id="3_xctkv"]
+[ext_resource type="Texture2D" uid="uid://dk3hep7x701ri" path="res://assets/basic_star4.png" id="4_726j8"]
+[ext_resource type="Script" uid="uid://bbpvaoorvj0db" path="res://src/background/StarType.gd" id="5_ff15o"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uucd3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o3day")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2kmyk")
+}, {
+"duration": 10.0,
+"texture": ExtResource("3_xctkv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_726j8")
+}],
+"loop": 1,
+"name": &"star_small",
+"speed": 5.0
+}]
+
+[resource]
+script = ExtResource("5_ff15o")
+frames = SubResource("SpriteFrames_uucd3")
+metadata/_custom_type_script = "uid://bbpvaoorvj0db"

@@ -31,7 +31,13 @@ func _physics_process(delta: float) -> void:
 	self.rotate(rotational_velocity)
 	var collision = move_and_collide(velocity * delta)
 	if collision:
+		#velocity = velocity.bounce(collision.get_normal())
+		var other := collision.get_collider()
+		if other is RigidBody2D:
+			## This will have to change.
+			other.apply_central_impulse(-collision.get_normal() * velocity.length() * mass / PX_PER_M)
 		velocity = velocity.bounce(collision.get_normal())
+
 
 func dry_mass(burn_rate: float, delta: float) -> float:
 	var fuel_burn = min(fuel_l, burn_rate * delta)

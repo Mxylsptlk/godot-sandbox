@@ -18,7 +18,7 @@ metadata/_custom_type_script = "uid://dvwp0lcrjqftl"
 
 [sub_resource type="Resource" id="Resource_bl13t"]
 script = ExtResource("3_ky8oh")
-Isp = 250.0
+Isp = 50.0
 burn_rate_lps = 1.0
 mass = 10.0
 metadata/_custom_type_script = "uid://dkeaiati0y6m0"

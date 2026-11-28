@@ -1,11 +1,59 @@
 [gd_scene format=3 uid="uid://bawg5gp372fkx"]
 
+[ext_resource type="Script" uid="uid://ck5hgq1mwrgp8" path="res://src/background/StarLayer.gd" id="1_iyx0m"]
 [ext_resource type="PackedScene" uid="uid://cwwfd8tmcxv6w" path="res://scenes/Player.tscn" id="2_bl13t"]
 [ext_resource type="PackedScene" uid="uid://dpf033sb6dcbn" path="res://scenes/Meteor.tscn" id="2_iyx0m"]
+[ext_resource type="Script" uid="uid://bbpvaoorvj0db" path="res://src/background/StarType.gd" id="2_j5jx5"]
+[ext_resource type="Resource" uid="uid://gffpfsbat28h" path="res://resources/background/galaxy.tres" id="3_lpvoh"]
+[ext_resource type="Resource" uid="uid://bsfk5hfq0p748" path="res://resources/background/pulsar.tres" id="4_jcd4p"]
+[ext_resource type="Resource" uid="uid://cujelhbgbk1u6" path="res://resources/background/star_small.tres" id="5_uacia"]
+[ext_resource type="Resource" uid="uid://csbmy4wtuyejo" path="res://resources/background/star_bright.tres" id="6_yk7ts"]
 
 [node name="Test" type="Node2D" unique_id=369651208]
+
+[node name="FarLayer" type="Parallax2D" parent="." unique_id=76435665]
+scroll_scale = Vector2(0.02, 0.02)
+repeat_size = Vector2(2048, 2048)
+script = ExtResource("1_iyx0m")
+star_types = Array[ExtResource("2_j5jx5")]([ExtResource("3_lpvoh"), ExtResource("4_jcd4p"), ExtResource("5_uacia")])
+count_range = Vector2i(1, 1)
+scale_range = Vector2(0.8, 1.2)
+brightness = 0.7
+metadata/_custom_type_script = "uid://ck5hgq1mwrgp8"
+
+[node name="DeepStars" type="Parallax2D" parent="." unique_id=2030648177]
+scroll_scale = Vector2(0.08, 0.08)
+repeat_size = Vector2(1280, 1280)
+script = ExtResource("1_iyx0m")
+star_types = Array[ExtResource("2_j5jx5")]([ExtResource("5_uacia")])
+count_range = Vector2i(30, 40)
+scale_range = Vector2(0.2, 0.4)
+brightness = 0.4
+metadata/_custom_type_script = "uid://ck5hgq1mwrgp8"
+
+[node name="MidStars" type="Parallax2D" parent="." unique_id=1847218278]
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(1536, 1536)
+script = ExtResource("1_iyx0m")
+star_types = Array[ExtResource("2_j5jx5")]([ExtResource("5_uacia")])
+count_range = Vector2i(20, 30)
+scale_range = Vector2(0.4, 0.7)
+brightness = 0.7
+metadata/_custom_type_script = "uid://ck5hgq1mwrgp8"
+
+[node name="NearStars" type="Parallax2D" parent="." unique_id=1338504119]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(1792, 1792)
+script = ExtResource("1_iyx0m")
+star_types = Array[ExtResource("2_j5jx5")]([ExtResource("6_yk7ts")])
+count_range = Vector2i(10, 20)
+scale_range = Vector2(0.7, 1)
+metadata/_custom_type_script = "uid://ck5hgq1mwrgp8"
 
 [node name="Player" parent="." unique_id=1280496191 instance=ExtResource("2_bl13t")]
 
 [node name="Meteor" parent="." unique_id=1215686300 instance=ExtResource("2_iyx0m")]
 position = Vector2(395, -171)
+
+[node name="Meteor2" parent="." unique_id=1219654570 instance=ExtResource("2_iyx0m")]
+position = Vector2(363, 157)
