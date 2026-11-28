@@ -15,14 +15,14 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_i8fhp")
 }, {
-"duration": 10.0,
+"duration": 20.0,
 "texture": ExtResource("3_xk3cq")
 }, {
 "duration": 1.0,
 "texture": ExtResource("4_m13h6")
 }],
 "loop": 1,
-"name": &"star_small",
+"name": &"default",
 "speed": 5.0
 }]
 

@@ -22,7 +22,7 @@ animations = [{
 "texture": ExtResource("4_726j8")
 }],
 "loop": 1,
-"name": &"star_small",
+"name": &"default",
 "speed": 5.0
 }]
 

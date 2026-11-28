@@ -33,10 +33,10 @@ func _physics_process(delta: float) -> void:
 	if collision:
 		#velocity = velocity.bounce(collision.get_normal())
 		var other := collision.get_collider()
+		velocity = velocity.bounce(collision.get_normal()) / 2
 		if other is RigidBody2D:
 			## This will have to change.
-			other.apply_central_impulse(-collision.get_normal() * velocity.length() * mass / PX_PER_M)
-		velocity = velocity.bounce(collision.get_normal())
+			other.apply_central_impulse(-velocity)
 
 
 func dry_mass(burn_rate: float, delta: float) -> float:
@@ -58,5 +58,5 @@ func accelerate(delta: float) -> bool:
 
 func accelerate_rotation(dir: int, delta: float) -> void:
 	var dv = get_dv(dry_mass(loadout.stearing_thrusters.burn_rate_lps, delta))
-	rotational_velocity += dir * dv / mass
+	rotational_velocity += dir * dv / (mass * loadout.radius**2)
 	print(rotational_velocity)

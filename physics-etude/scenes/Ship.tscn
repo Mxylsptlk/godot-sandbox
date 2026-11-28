@@ -30,6 +30,7 @@ metadata/_custom_type_script = "uid://dkeaiati0y6m0"
 
 [sub_resource type="Resource" id="Resource_dwbmg"]
 script = ExtResource("2_qq457")
+radius = 5.0
 hull = SubResource("Resource_qq457")
 thrusters = SubResource("Resource_jgha0")
 stearing_thrusters = SubResource("Resource_bl13t")
