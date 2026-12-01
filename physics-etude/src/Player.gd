@@ -12,4 +12,6 @@ func _process(delta: float) -> void:
 	if abs(inputs.x) > 0:
 		print(inputs.x)
 		ship.accelerate_rotation(inputs.x, delta)
+	else:
+		ship.decelerate_rotation(delta)
 	#ship.rotate(inputs.x * delta)

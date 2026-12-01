@@ -1,44 +1,11 @@
 [gd_scene format=3 uid="uid://b2sm16c7e3708"]
 
 [ext_resource type="Script" uid="uid://d3s5njxl73i88" path="res://src/Ship.gd" id="1_gjfe0"]
-[ext_resource type="Script" uid="uid://dvwp0lcrjqftl" path="res://src/ship_attr/Hull.gd" id="2_ky8oh"]
-[ext_resource type="Script" uid="uid://blkgeu3qgr7c3" path="res://src/ship_attr/ShipLoadout.gd" id="2_qq457"]
-[ext_resource type="Script" uid="uid://dkeaiati0y6m0" path="res://src/ship_attr/Thrusters.gd" id="3_ky8oh"]
-[ext_resource type="Texture2D" uid="uid://dxbeltsd424yl" path="res://icon.svg" id="3_maf36"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_slbyd"]
-size = Vector2(128, 128)
-
-[sub_resource type="Resource" id="Resource_qq457"]
-script = ExtResource("2_ky8oh")
-texture = ExtResource("3_maf36")
-shape = SubResource("RectangleShape2D_slbyd")
-mass = 100.0
-metadata/_custom_type_script = "uid://dvwp0lcrjqftl"
-
-[sub_resource type="Resource" id="Resource_bl13t"]
-script = ExtResource("3_ky8oh")
-Isp = 50.0
-burn_rate_lps = 1.0
-mass = 10.0
-metadata/_custom_type_script = "uid://dkeaiati0y6m0"
-
-[sub_resource type="Resource" id="Resource_jgha0"]
-script = ExtResource("3_ky8oh")
-mass = 25.0
-metadata/_custom_type_script = "uid://dkeaiati0y6m0"
-
-[sub_resource type="Resource" id="Resource_dwbmg"]
-script = ExtResource("2_qq457")
-radius = 5.0
-hull = SubResource("Resource_qq457")
-thrusters = SubResource("Resource_jgha0")
-stearing_thrusters = SubResource("Resource_bl13t")
-metadata/_custom_type_script = "uid://blkgeu3qgr7c3"
+[ext_resource type="Resource" uid="uid://cb7wdga6ih1ab" path="res://resources/loadout/small_craft_starter.tres" id="2_gjfe0"]
 
 [node name="Ship" type="CharacterBody2D" unique_id=1906630847]
 script = ExtResource("1_gjfe0")
-loadout = SubResource("Resource_dwbmg")
+loadout = ExtResource("2_gjfe0")
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=1973789674]
 

@@ -10,6 +10,7 @@ bounce = 1.0
 size = Vector2(124, 124)
 
 [node name="Meteor" type="RigidBody2D" unique_id=1215686300]
+mass = 1000.0
 physics_material_override = SubResource("PhysicsMaterial_k6q0x")
 gravity_scale = 0.0
 script = ExtResource("1_pkplu")
