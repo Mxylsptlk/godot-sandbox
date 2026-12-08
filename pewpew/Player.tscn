@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://wcmhr8xdss5d"]
+
+[ext_resource type="Script" uid="uid://ptmvodxjrui7" path="res://player.gd" id="1_xhfnw"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_k6q0x"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ftqe3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k6q0x"]
+size = Vector2(80, 88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ftqe3"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=887541632]
+script = ExtResource("1_xhfnw")
+metadata/_edit_group_ = true
+
+[node name="Body" type="Sprite2D" parent="." unique_id=1146043017]
+scale = Vector2(70.5, 75.5)
+texture = SubResource("CanvasTexture_k6q0x")
+
+[node name="Hand" type="Sprite2D" parent="." unique_id=736150342]
+position = Vector2(32, 32)
+scale = Vector2(14.500001, 12.499999)
+texture = SubResource("CanvasTexture_ftqe3")
+
+[node name="PlayerCollision" type="CollisionShape2D" parent="." unique_id=908667631]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_k6q0x")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=424954214]
+
+[node name="Hitbox" type="CollisionShape2D" parent="Area2D" unique_id=388603625]
+shape = SubResource("RectangleShape2D_ftqe3")

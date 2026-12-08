@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://diesp58lsivuv"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_k6q0x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ftqe3"]
+size = Vector2(16, 8)
+
+[node name="Bullet" type="RigidBody2D" unique_id=351013217]
+
+[node name="Body" type="Sprite2D" parent="." unique_id=1199436046]
+position = Vector2(0, 4)
+scale = Vector2(16, 8.000001)
+texture = SubResource("CanvasTexture_k6q0x")
+
+[node name="BulletCollision" type="CollisionShape2D" parent="." unique_id=1236969703]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_ftqe3")
