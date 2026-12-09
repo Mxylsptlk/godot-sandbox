@@ -23,10 +23,16 @@ func _physics_process(delta: float) -> void:
 		bullet_reload_time = BULLET_RELOAD_TIME
 		fire()
 
-func fire():
+func fire() -> void:
 	var bullet_instance = bullet.instantiate()
 	bullet_instance.position = $Hand.get_global_position()
 	bullet_instance.rotation = rotation
 	bullet_instance.apply_central_impulse(Vector2(BULLET_SPEED, 0).rotated(rotation))
 	get_tree().get_root().call_deferred("add_child", bullet_instance)
 	
+func kill() -> void:
+	get_tree().reload_current_scene()
+
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	kill()
